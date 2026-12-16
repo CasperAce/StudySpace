@@ -1,2 +1,0 @@
-# StudySpace
-School works
